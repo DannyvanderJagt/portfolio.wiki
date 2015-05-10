@@ -1,6 +1,6 @@
-# Home
-# About (me)
-# Contact
-# Projects
-# Project
-# Photography
+### Home
+### About (me)
+### Contact
+### Projects
+### Project
+### Photography

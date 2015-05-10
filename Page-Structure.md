@@ -14,4 +14,4 @@
 - [base] / project / [year] / [title]
 
 ### Photography
-- [base] / photos
+- [base] / photography
